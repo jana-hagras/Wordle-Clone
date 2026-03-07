@@ -1,1 +1,1 @@
-# Wordle-Demo
+# Wordle Clone
