@@ -1,61 +1,35 @@
-# 🎯 Wordle Clone
+# 🧩 Wordle Clone
 
-A fun and interactive **Wordle-inspired word guessing game** built with a clean UI and smooth gameplay experience. Guess the hidden word in limited attempts and challenge your vocabulary skills!
+A fully responsive, browser-based word guessing game inspired by the viral hit. Built with vanilla JavaScript to demonstrate core programming logic and DOM manipulation.
 
----
+## 🚀 Live Demo
+[Link to your GitHub Pages or Vercel link here]
 
-## ✨ Features
-
-- 🎮 Classic Wordle gameplay mechanics  
-- 🟩 Color-coded hints (correct / wrong position / not in word)  
-- ⌨️ On-screen keyboard support  
-- 🔄 New word each round  
-- 📱 Responsive design (mobile + desktop)  
-- ⚡ Fast and lightweight  
-- 🎨 Smooth UI animations
-
----
+## ✨ Key Features
+- **Game Logic:** Implements 5-letter word validation and green/yellow/gray feedback loops.
+- **Persistence:** Saves game state to `localStorage` so you can return to your game.
+- **Responsive:** Mobile-first design that works perfectly on desktop and touch devices.
+- **Accessibility:** Keyboard support for a seamless experience.
 
 ## 🛠️ Tech Stack
+- **Languages:** HTML5, CSS3, JavaScript (ES6+)
+- **Deployment:** GitHub Pages
 
-- HTML5  
-- CSS3 / Tailwind (if used)  
-- JavaScript (Vanilla / React / etc.)  
-- Optional: API for word generation
+## 📦 Getting Started
 
----
+### Prerequisites
+- A modern web browser.
 
-## 📦 Installation
+### Installation
+1. **Clone the repository:**
+   `git clone https://github.com/jana-hagras/Wordle-Clone.git`
+2. **Open the project:**
+   Use the **VS Code Live Server** extension or deploy to GitHub Pages.
 
-Clone the repository:
-
-```bash
-git clone https://github.com/jana-hagras/Wordle-Clone.git
-
-Navigate into the project:
-cd wordle-clone
-
-Run the project:
-open index.html
-
-```
-
-🎮 How to Play
-Type a 5-letter word
-Press Enter to submit
-Get feedback:
-🟩 Green: correct letter & position
-🟨 Yellow: correct letter, wrong position
-⬛ Gray: letter not in word
-Guess the word in 6 tries or less!
-
-----
-
-📁 Project Structure
-wordle-clone/
-│
-├── assets/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+## 💡 How to Play
+1. Type a 5-letter word and press **Enter**.
+2. **Feedback colors:**
+   - 🟩 **Green:** Correct letter, correct spot.
+   - 🟨 **Yellow:** Correct letter, wrong spot.
+   - ⬛ **Gray:** Letter not in the word.
+3. You have 6 attempts to guess the daily word!
